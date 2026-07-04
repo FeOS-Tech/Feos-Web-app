@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="25" height="25" viewBox="0 0 25 25">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e30613"/>
+      <stop offset="1" stop-color="#1e1e1c"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_awesome-arrow-alt-circle-right" data-name="Icon awesome-arrow-alt-circle-right" d="M13.063.563a12.5,12.5,0,1,1-12.5,12.5A12.5,12.5,0,0,1,13.063.563ZM7.216,15.28h5.847v3.574a.605.605,0,0,0,1.033.428l5.761-5.791a.6.6,0,0,0,0-.852L14.1,6.843a.6.6,0,0,0-1.033.428v3.574H7.216a.607.607,0,0,0-.6.6v3.226A.607.607,0,0,0,7.216,15.28Z" transform="translate(-0.563 -0.563)" fill="url(#linear-gradient)"/>
+</svg>
